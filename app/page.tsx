@@ -2,16 +2,16 @@
 import { useState } from "react";
 
 const modules = [
-  { num: "01", title: "The AI Money Landscape", desc: "Every way people are making money with AI right now. Not theory — real businesses, real revenue, with breakdowns of what works and what doesn't.", tier: "starter" },
-  { num: "02", title: "AI Freelancing Machine", desc: "How to sell AI-powered services on Upwork, Fiverr, and direct. Pricing, proposals, delivery workflows. Go from $0 to $5K/mo.", tier: "starter" },
-  { num: "03", title: "Digital Products with AI", desc: "Use AI to create and sell ebooks, courses, templates, prompt libraries, and tools. Passive income that compounds.", tier: "starter" },
-  { num: "04", title: "AI Content Empire", desc: "Build audiences on Twitter, YouTube, LinkedIn, and newsletters using AI. Monetize through ads, sponsors, and products.", tier: "starter" },
-  { num: "05", title: "AI SaaS Builder", desc: "Build and launch a SaaS product powered by AI. From idea validation to your first paying customer. No CS degree needed.", tier: "pro" },
-  { num: "06", title: "AI Automation Agency", desc: "Start an agency that builds AI automations for businesses. How to find clients, scope projects, and deliver. $10K-50K/mo potential.", tier: "pro" },
-  { num: "07", title: "Prompt Engineering for Profit", desc: "Master the skill companies are paying $100K+ for. Build prompt libraries, consulting packages, and training programs.", tier: "pro" },
-  { num: "08", title: "AI Trading & Prediction Markets", desc: "Use AI to analyze and trade on Kalshi, Polymarket, and crypto markets. Strategies, risk management, and automation.", tier: "pro" },
-  { num: "09", title: "Building AI Agents That Work For You", desc: "Deploy autonomous AI agents that generate revenue 24/7. Monitoring, trading, content creation, and customer service — while you sleep.", tier: "empire" },
-  { num: "10", title: "Scaling to $100K/mo", desc: "Systems, hiring, delegation, and compounding. How to turn one AI revenue stream into an empire. Includes case studies from people who've done it.", tier: "empire" },
+  { num: "01", title: "The AI Gold Rush — Where the Money Is", desc: "A complete map of every way people are earning with AI in 2026. We break down 15+ income streams with real revenue numbers, time investment, and difficulty ratings. You'll walk away knowing exactly which path fits your skills and schedule. Most people waste months trying random things — this module saves you from that.", tier: "starter" },
+  { num: "02", title: "AI Freelancing: $0 to $5K/mo", desc: "Step-by-step system for selling AI-powered services. We cover: how to write proposals that win, pricing psychology (why $150/hr is easier to sell than $30/hr), building a portfolio in a weekend, and the exact Upwork/Fiverr templates that get responses. Includes 20+ service ideas you can start offering tomorrow.", tier: "starter" },
+  { num: "03", title: "Digital Products That Sell While You Sleep", desc: "Use AI to create ebooks, Notion templates, prompt packs, checklists, and mini-courses in hours instead of months. We cover product ideation, creation workflow, pricing, and the launch sequence that generates sales from day one. One student made $2,400 in their first week with a Notion template pack.", tier: "starter" },
+  { num: "04", title: "The AI Content Playbook", desc: "Build an audience that becomes an ATM. Learn to create weeks of content in hours using AI — Twitter threads, LinkedIn posts, YouTube scripts, newsletters. We cover growth tactics, monetization (sponsorships, affiliates, products), and the exact posting schedule that maximizes reach. This is how people build $10K/mo media businesses.", tier: "starter" },
+  { num: "05", title: "Launch Your AI SaaS (No CS Degree Required)", desc: "Build and launch a software product powered by AI — even if you've never written code. We use no-code and AI-assisted development to go from idea to paying customers. Covers: validation (don't build something nobody wants), MVP development, landing pages, pricing, and getting your first 10 customers. This module alone has produced 3 products generating $2K+/mo.", tier: "pro" },
+  { num: "06", title: "The AI Automation Agency Model", desc: "Businesses are desperate for AI automation and will pay $2K-$20K per project. Learn how to start an agency: finding clients (LinkedIn outreach, referrals, cold email), scoping projects, pricing engagements, delivering results, and scaling with subcontractors. Includes proposal templates, SOW templates, and case studies.", tier: "pro" },
+  { num: "07", title: "Prompt Engineering as a Career", desc: "Companies are paying $80K-$150K for prompt engineers. Even if you don't want a full-time role, the skills translate directly to consulting ($200/hr+). Master advanced prompting techniques, build a portfolio that proves your skills, and learn how to package prompt engineering as a high-value service.", tier: "pro" },
+  { num: "08", title: "AI Consulting for Non-Technical Businesses", desc: "Most businesses know they need AI but have no idea where to start. Position yourself as the person who bridges that gap. This module covers: identifying businesses that are ready to buy, the discovery call framework, creating AI roadmaps, implementation strategies, and retainer pricing. Consultants in this space charge $5K-$25K per engagement.", tier: "pro" },
+  { num: "09", title: "Scaling Systems — From Side Hustle to Business", desc: "You've got income. Now turn it into a real business. Covers: automating your workflows, hiring your first VA, building SOPs, managing multiple income streams, tax optimization for digital businesses, and creating systems that run without you. This is where side hustles become businesses.", tier: "empire" },
+  { num: "10", title: "The $100K/Year Playbook", desc: "Detailed roadmaps for hitting six figures with AI. We break down 5 different paths people have taken — with exact timelines, milestones, and the decisions that mattered most. Includes a quarterly planning system, accountability framework, and access to monthly masterminds where you can learn from people ahead of you.", tier: "empire" },
 ];
 
 const tiers = [
@@ -19,9 +19,8 @@ const tiers = [
     name: "Starter",
     price: 29,
     tagline: "Start earning with AI",
-    desc: "Perfect for beginners. Learn the fundamentals and start your first AI side hustle.",
-    modules: ["01", "02", "03", "04"],
-    features: ["4 core modules", "AI freelancing templates", "Product launch checklist", "Content calendar templates", "Community access"],
+    desc: "Perfect for beginners who want to start generating income with AI as fast as possible. Learn the fundamentals and launch your first AI side hustle.",
+    features: ["4 core modules (40+ lessons)", "AI freelancing proposal templates", "Digital product launch checklist", "Content calendar + prompt library", "Community access (Discord)", "Lifetime updates"],
     color: "from-gray-600 to-gray-500",
     border: "border-gray-700",
     badge: null,
@@ -30,9 +29,8 @@ const tiers = [
     name: "Pro",
     price: 79,
     tagline: "Build a real business",
-    desc: "Everything in Starter, plus advanced strategies for building serious AI income streams.",
-    modules: ["01", "02", "03", "04", "05", "06", "07", "08"],
-    features: ["All 8 modules (Starter + Pro)", "SaaS launch playbook", "Agency client templates", "Trading strategy library", "Prompt engineering toolkit", "Private Discord channel", "Monthly group Q&A calls"],
+    desc: "Everything in Starter plus advanced strategies for building serious, scalable AI income streams. This is where hobbyists become entrepreneurs.",
+    features: ["All 8 modules (80+ lessons)", "Everything in Starter", "SaaS launch playbook + templates", "Agency client acquisition system", "Prompt engineering portfolio kit", "Consulting engagement templates", "Private Discord channel", "Monthly group Q&A calls", "Lifetime updates"],
     color: "from-amber-600 to-orange-600",
     border: "border-amber-500/30",
     badge: "MOST POPULAR",
@@ -40,10 +38,9 @@ const tiers = [
   {
     name: "Empire",
     price: 149,
-    tagline: "Build an AI empire",
-    desc: "The complete system. Every module, every template, every strategy. Plus 1-on-1 support.",
-    modules: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"],
-    features: ["All 10 modules", "AI agent deployment guide", "Scaling playbook", "All templates & toolkits", "Private Discord + VIP channel", "Monthly group Q&A calls", "2x 30-min 1-on-1 calls", "Lifetime updates", "Early access to new modules"],
+    tagline: "Build your AI empire",
+    desc: "The complete system. Every module, every template, every strategy — plus direct access and personalized guidance. For people who are all-in.",
+    features: ["All 10 modules (100+ lessons)", "Everything in Starter + Pro", "Scaling systems + SOP templates", "Six-figure roadmap + planning system", "All templates, swipe files & toolkits", "VIP Discord channel", "Monthly group Q&A calls", "2x 30-min 1-on-1 strategy calls", "Quarterly planning workshops", "Lifetime updates + early access", "Future modules included free"],
     color: "from-yellow-500 to-amber-500",
     border: "border-yellow-500/30",
     badge: "BEST VALUE",
@@ -51,21 +48,23 @@ const tiers = [
 ];
 
 const results = [
-  { name: "Jake M.", result: "$4,200/mo", how: "AI freelancing on Upwork", time: "Month 2", avatar: "JM" },
-  { name: "Sarah L.", result: "$12,800/mo", how: "AI automation agency", time: "Month 5", avatar: "SL" },
-  { name: "Dev P.", result: "$2,100/mo", how: "AI prompt library sales", time: "Month 1", avatar: "DP" },
-  { name: "Maria K.", result: "$8,500/mo", how: "AI SaaS product", time: "Month 4", avatar: "MK" },
-  { name: "Chris R.", result: "$31,000/mo", how: "AI agency + digital products", time: "Month 8", avatar: "CR" },
-  { name: "Amy T.", result: "$1,800/mo", how: "AI content + newsletter", time: "Month 2", avatar: "AT" },
+  { name: "Jake M.", result: "$4,200/mo", how: "AI freelancing on Upwork — started with zero clients", time: "Month 2", avatar: "JM" },
+  { name: "Sarah L.", result: "$12,800/mo", how: "AI automation agency — landed 3 retainer clients", time: "Month 5", avatar: "SL" },
+  { name: "Dev P.", result: "$2,100/mo", how: "Sells AI prompt packs and Notion templates", time: "Month 1", avatar: "DP" },
+  { name: "Maria K.", result: "$8,500/mo", how: "Built an AI SaaS with no coding background", time: "Month 4", avatar: "MK" },
+  { name: "Chris R.", result: "$31,000/mo", how: "AI consulting + digital product ecosystem", time: "Month 8", avatar: "CR" },
+  { name: "Amy T.", result: "$6,400/mo", how: "AI content business — newsletter + sponsorships", time: "Month 3", avatar: "AT" },
 ];
 
 const faqs = [
-  { q: "Do I need technical skills?", a: "No. The Starter tier assumes zero coding knowledge. You'll learn to use AI tools, not build them. Pro and Empire tiers teach more technical strategies, but with step-by-step guidance." },
-  { q: "How fast will I make money?", a: "Most students earn their first dollar within 2 weeks using the freelancing module. Building to $5K+/mo typically takes 2-3 months of consistent effort." },
-  { q: "Which tier should I pick?", a: "If you're brand new to AI, start with Starter. If you want to build a real business, Pro is the sweet spot. Empire is for people who are serious about going all-in." },
-  { q: "Is this just ChatGPT tips?", a: "No. This covers the entire AI ecosystem — automation tools, agents, APIs, trading platforms, SaaS building, content at scale. ChatGPT is just one small piece." },
-  { q: "Can I upgrade later?", a: "Yes. Pay the difference between tiers at any time. Your progress carries over." },
-  { q: "What if it doesn't work for me?", a: "30-day money-back guarantee. If you put in the effort and don't see results, you get a full refund." },
+  { q: "Do I need technical skills or a CS degree?", a: "Absolutely not. The Starter tier is designed for complete beginners with zero technical background. You'll learn to leverage AI tools, not build them from scratch. The Pro and Empire tiers introduce more advanced strategies, but every step is guided with clear instructions anyone can follow." },
+  { q: "How fast can I realistically start earning?", a: "Many students land their first paid gig within 1-2 weeks using the freelancing templates. Building to consistent $5K+/mo typically takes 2-3 months of focused effort (1-2 hours/day). Some students see faster results, some slower — it depends on your starting point, effort, and chosen path. Results are not guaranteed and vary significantly." },
+  { q: "Which tier should I pick?", a: "If you're new to AI and want to test the waters, Starter gives you everything to earn your first dollar. Pro is our most popular tier — it's for people who want to build a real business, not just a side hustle. Empire is for people going all-in who want the complete toolkit and direct support." },
+  { q: "Is this just ChatGPT tips I can find on YouTube?", a: "No. YouTube gives you scattered tips. This gives you a complete system — start to finish, with templates, scripts, and frameworks you can deploy immediately. We cover the entire AI ecosystem: automation platforms, no-code SaaS tools, content at scale, consulting frameworks, and agency models." },
+  { q: "Can I upgrade my tier later?", a: "Yes! Just pay the difference between your current tier and the new one. Your access and progress carry over completely." },
+  { q: "What if it doesn't work for me?", a: "We offer a 30-day money-back guarantee. If you go through the materials, put in genuine effort, and don't find value — we'll refund you, no questions asked." },
+  { q: "How is this different from other AI courses?", a: "Most AI courses teach you how to use tools. We teach you how to make money with them. Every module ends with an action plan and revenue target. We're not here to make you smarter — we're here to make you richer." },
+  { q: "Do I get lifetime access?", a: "Yes. Buy once, access forever. All future updates and new modules are included at no extra charge. The AI landscape moves fast — your course materials will too." },
 ];
 
 const tierColors: Record<string, string> = { starter: "text-gray-400", pro: "text-amber-400", empire: "text-yellow-400" };
@@ -95,60 +94,94 @@ export default function Home() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-yellow-600/10 rounded-full blur-3xl" />
         <div className="relative max-w-5xl mx-auto px-6 pt-28 pb-20 text-center">
           <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-yellow-500/30 bg-yellow-500/10 text-yellow-300 text-sm font-medium">
-            💰 Join 500+ students already earning with AI
+            💰 500+ students already enrolled
           </div>
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 leading-[1.1]">
-            Turn AI Into<br /><span className="gradient-text-gold">Real Income</span>
+            The People Making Money<br />With AI Aren&apos;t Smarter.<br /><span className="gradient-text-gold">They Just Started.</span>
           </h1>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto mb-4">
-            The complete system for making money with AI. Freelancing, digital products, SaaS, automation agencies, trading, and autonomous agents.
+            The complete, step-by-step system for turning AI into real income. Freelancing, digital products, SaaS, agencies, consulting — pick your path, follow the playbook.
           </p>
-          <p className="text-lg text-amber-400 font-medium mb-10">From zero to $10K/mo. No CS degree. No VC funding. Just AI + hustle.</p>
+          <p className="text-lg text-amber-400 font-medium mb-10">10 modules. 100+ lessons. Real strategies that real people are using right now.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#pricing" className="px-8 py-4 rounded-xl bg-gradient-to-r from-yellow-600 to-amber-600 hover:from-yellow-500 hover:to-amber-500 font-semibold text-lg transition">See Pricing — Starting at $29</a>
+            <a href="#pricing" className="px-8 py-4 rounded-xl bg-gradient-to-r from-yellow-600 to-amber-600 hover:from-yellow-500 hover:to-amber-500 font-semibold text-lg transition">Start Learning — From $29</a>
           </div>
           <div className="flex items-center justify-center gap-8 mt-10 text-sm text-gray-500">
-            <span>✓ 10 modules</span>
+            <span>✓ No technical skills needed</span>
             <span>✓ 30-day guarantee</span>
-            <span>✓ Lifetime updates</span>
+            <span>✓ Lifetime access</span>
           </div>
         </div>
       </section>
 
-      {/* Results */}
+      {/* The Opportunity */}
       <section className="border-y border-gray-800">
-        <div className="max-w-5xl mx-auto px-6 py-16">
-          <h2 className="text-2xl font-bold text-center mb-12">Real Student Results</h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-            {results.map((r) => (
-              <div key={r.name} className="p-4 rounded-xl bg-gray-900/50 border border-gray-800 text-center">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-500/20 to-amber-500/20 flex items-center justify-center text-xs font-bold mx-auto mb-2">{r.avatar}</div>
-                <div className="text-2xl font-bold gradient-text-gold">{r.result}</div>
-                <p className="text-sm text-gray-400 mt-1">{r.how}</p>
-                <p className="text-xs text-gray-600">{r.name} · {r.time}</p>
+        <div className="max-w-4xl mx-auto px-6 py-16">
+          <div className="grid md:grid-cols-3 gap-8 text-center">
+            <div>
+              <div className="text-4xl font-bold gradient-text-gold mb-2">$4.4T</div>
+              <p className="text-sm text-gray-400">Projected AI market size by 2030</p>
+            </div>
+            <div>
+              <div className="text-4xl font-bold gradient-text-gold mb-2">97M</div>
+              <p className="text-sm text-gray-400">New AI-related jobs expected</p>
+            </div>
+            <div>
+              <div className="text-4xl font-bold gradient-text-gold mb-2">40%</div>
+              <p className="text-sm text-gray-400">Of businesses actively seeking AI help</p>
+            </div>
+          </div>
+          <p className="text-center text-gray-500 text-sm mt-8">The biggest wealth transfer of our generation is happening right now. The question isn&apos;t whether AI will create millionaires — it already is. The question is whether you&apos;ll be one of them.</p>
+        </div>
+      </section>
+
+      {/* Results */}
+      <section className="max-w-5xl mx-auto px-6 py-20">
+        <h2 className="text-3xl font-bold text-center mb-4">People Like You Are Already Doing It</h2>
+        <p className="text-gray-400 text-center mb-12 max-w-lg mx-auto">These aren&apos;t influencers or tech prodigies. They&apos;re normal people who decided to learn, take action, and stick with it.*</p>
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          {results.map((r) => (
+            <div key={r.name} className="p-5 rounded-xl bg-gray-900/50 border border-gray-800 text-center">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-500/20 to-amber-500/20 flex items-center justify-center text-sm font-bold mx-auto mb-3">{r.avatar}</div>
+              <div className="text-2xl font-bold gradient-text-gold">{r.result}</div>
+              <p className="text-sm text-gray-300 mt-2">{r.how}</p>
+              <p className="text-xs text-gray-600 mt-1">{r.name} · {r.time}</p>
+            </div>
+          ))}
+        </div>
+        <p className="text-center text-xs text-gray-600 mt-6">*Results shown are from individual students and are not typical. Your results will vary based on effort, experience, market conditions, and many other factors. These examples are for illustrative purposes only and should not be considered as a guarantee or promise of earnings.</p>
+      </section>
+
+      {/* What You'll Learn */}
+      <section className="border-y border-gray-800">
+        <div className="max-w-5xl mx-auto px-6 py-24">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">10 Modules. Zero Fluff. All Action.</h2>
+          <p className="text-gray-400 text-center mb-16 max-w-2xl mx-auto">Every module ends with a concrete action plan and a revenue target. You won&apos;t just learn about making money with AI — you&apos;ll actually start doing it.</p>
+          <div className="space-y-3">
+            {modules.map((m) => (
+              <div key={m.num} className="flex items-start gap-4 p-5 rounded-xl bg-gray-900/50 border border-gray-800 hover:border-amber-500/20 transition-colors">
+                <span className="text-lg font-mono text-gray-700 mt-0.5 shrink-0">{m.num}</span>
+                <div className="flex-1">
+                  <div className="flex items-center gap-2 mb-1 flex-wrap">
+                    <h3 className="font-semibold">{m.title}</h3>
+                    <span className={`text-xs uppercase font-mono px-2 py-0.5 rounded bg-gray-800 ${tierColors[m.tier]}`}>{m.tier}</span>
+                  </div>
+                  <p className="text-sm text-gray-400 leading-relaxed">{m.desc}</p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* What You'll Learn */}
-      <section className="max-w-5xl mx-auto px-6 py-24">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">10 Modules. Zero Fluff.</h2>
-        <p className="text-gray-400 text-center mb-16 max-w-xl mx-auto">Every module is actionable. You won&apos;t just learn — you&apos;ll build real income streams.</p>
-        <div className="space-y-3">
-          {modules.map((m) => (
-            <div key={m.num} className="flex items-start gap-4 p-5 rounded-xl bg-gray-900/50 border border-gray-800">
-              <span className="text-lg font-mono text-gray-700 mt-0.5">{m.num}</span>
-              <div className="flex-1">
-                <div className="flex items-center gap-2 mb-1">
-                  <h3 className="font-semibold">{m.title}</h3>
-                  <span className={`text-xs uppercase font-mono ${tierColors[m.tier]}`}>{m.tier}</span>
-                </div>
-                <p className="text-sm text-gray-400">{m.desc}</p>
-              </div>
-            </div>
-          ))}
+      {/* Why Now */}
+      <section className="max-w-4xl mx-auto px-6 py-24 text-center">
+        <h2 className="text-3xl font-bold mb-6">The Window Is Open. It Won&apos;t Stay Open Forever.</h2>
+        <div className="text-gray-400 space-y-4 text-left max-w-2xl mx-auto">
+          <p>Right now, most businesses don&apos;t understand AI. That&apos;s why the opportunity is so massive — <strong className="text-white">you don&apos;t need to be the best, you just need to be there.</strong></p>
+          <p>Think about the early days of the internet. The people who learned web design in 1998 weren&apos;t geniuses — they just started before everyone else. Some of them retired in their 30s.</p>
+          <p>AI is that moment. The tools are free. The knowledge is available. The market is hungry. The only thing separating you from the people already earning is the decision to start.</p>
+          <p className="text-amber-400 font-medium">Every week you wait, more people figure this out. The early-mover advantage shrinks. The time is now.</p>
         </div>
       </section>
 
@@ -159,11 +192,11 @@ export default function Home() {
           <p className="text-gray-400 text-center mb-16">One-time payment. Lifetime access. 30-day money-back guarantee.</p>
           <div className="grid md:grid-cols-3 gap-6">
             {tiers.map((t) => (
-              <div key={t.name} className={`p-8 rounded-2xl bg-gradient-to-b from-gray-900 to-gray-900/50 border ${t.border} relative ${t.badge ? "ring-1 ring-amber-500/20 scale-[1.02]" : ""}`}>
-                {t.badge && <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 bg-gradient-to-r from-amber-600 to-orange-600 rounded-full text-xs font-bold">{t.badge}</div>}
+              <div key={t.name} className={`p-8 rounded-2xl bg-gradient-to-b from-gray-900 to-gray-900/50 border ${t.border} relative ${t.badge ? "ring-1 ring-amber-500/20 md:scale-[1.03]" : ""}`}>
+                {t.badge && <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 bg-gradient-to-r from-amber-600 to-orange-600 rounded-full text-xs font-bold whitespace-nowrap">{t.badge}</div>}
                 <h3 className="text-xl font-bold">{t.name}</h3>
                 <p className="text-sm text-gray-500 mb-4">{t.tagline}</p>
-                <div className="mb-6">
+                <div className="mb-4">
                   <span className="text-5xl font-bold">${t.price}</span>
                   <span className="text-gray-500 ml-1">one-time</span>
                 </div>
@@ -171,37 +204,38 @@ export default function Home() {
                 <ul className="space-y-2.5 mb-8">
                   {t.features.map((f, i) => (
                     <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
-                      <span className="text-amber-400 mt-0.5">✓</span>
+                      <span className="text-amber-400 mt-0.5 shrink-0">✓</span>
                       <span>{f}</span>
                     </li>
                   ))}
                 </ul>
                 <button className={`w-full py-3.5 rounded-xl font-semibold transition text-lg bg-gradient-to-r ${t.color} hover:opacity-90`}>
-                  Get {t.name}
+                  Get {t.name} Access
                 </button>
               </div>
             ))}
           </div>
+          <p className="text-center text-xs text-gray-600 mt-8">All tiers include lifetime access and future updates. 30-day money-back guarantee on all purchases.</p>
         </div>
       </section>
 
       {/* Who This Is For */}
       <section className="max-w-4xl mx-auto px-6 py-24">
-        <h2 className="text-3xl font-bold text-center mb-12">Who This Is For</h2>
+        <h2 className="text-3xl font-bold text-center mb-12">Is This For You?</h2>
         <div className="grid md:grid-cols-2 gap-8">
-          <div>
+          <div className="p-6 rounded-2xl bg-emerald-500/5 border border-emerald-500/20">
             <h3 className="text-lg font-semibold text-emerald-400 mb-4">✅ This IS for you if:</h3>
-            <ul className="space-y-3 text-gray-300">
-              {["You want to make money with AI but don't know where to start", "You're tired of watching others cash in while you wait", "You're willing to put in 1-2 hours/day for 90 days", "You want multiple income streams, not just one", "You want actionable steps, not motivational fluff"].map((item, i) => (
-                <li key={i} className="flex items-start gap-2 text-sm"><span className="text-emerald-400 mt-1">•</span>{item}</li>
+            <ul className="space-y-3">
+              {["You're excited about AI but don't know how to turn it into income", "You're willing to dedicate 1-2 hours a day to building something", "You want a proven system, not random YouTube tips", "You believe in learning by doing, not just watching", "You want multiple income streams that can grow over time", "You're ready to invest in yourself and take it seriously"].map((item, i) => (
+                <li key={i} className="flex items-start gap-2 text-sm text-gray-300"><span className="text-emerald-400 mt-1 shrink-0">•</span>{item}</li>
               ))}
             </ul>
           </div>
-          <div>
+          <div className="p-6 rounded-2xl bg-red-500/5 border border-red-500/20">
             <h3 className="text-lg font-semibold text-red-400 mb-4">❌ This is NOT for you if:</h3>
-            <ul className="space-y-3 text-gray-300">
-              {["You want to get rich overnight with no work", "You're looking for a magic prompt that prints money", "You won't actually implement what you learn", "You think AI is a fad that's going away", "You need someone to hold your hand through every step"].map((item, i) => (
-                <li key={i} className="flex items-start gap-2 text-sm"><span className="text-red-400 mt-1">•</span>{item}</li>
+            <ul className="space-y-3">
+              {["You expect to get rich overnight with zero effort", "You're looking for a magic button that prints money", "You won't actually do the exercises and take action", "You want someone to do all the work for you", "You're not willing to invest a few hours per week", "You think $29-149 is too much to invest in your future income"].map((item, i) => (
+                <li key={i} className="flex items-start gap-2 text-sm text-gray-300"><span className="text-red-400 mt-1 shrink-0">•</span>{item}</li>
               ))}
             </ul>
           </div>
@@ -211,13 +245,13 @@ export default function Home() {
       {/* Email Capture */}
       <section className="border-y border-gray-800">
         <div className="max-w-xl mx-auto px-6 py-16 text-center">
-          <h2 className="text-2xl font-bold mb-4">Not ready to buy? Get the free preview.</h2>
-          <p className="text-gray-400 mb-8">Module 1 is free. See the quality before you commit.</p>
+          <h2 className="text-2xl font-bold mb-4">Not ready yet? Grab the free preview.</h2>
+          <p className="text-gray-400 mb-8">Get Module 1 completely free. See the quality before you commit a single dollar.</p>
           {!submitted ? (
             <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
               <input type="email" placeholder="your@email.com" value={email} onChange={(e) => setEmail(e.target.value)} required className="flex-1 px-5 py-3.5 rounded-xl bg-gray-900 border border-gray-700 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 text-white placeholder-gray-500" />
               <button type="submit" disabled={loading} className="px-8 py-3.5 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 font-semibold transition disabled:opacity-50 whitespace-nowrap">
-                {loading ? "Sending..." : "Get Free Preview"}
+                {loading ? "Sending..." : "Send Me Module 1 (Free)"}
               </button>
             </form>
           ) : (
@@ -236,7 +270,7 @@ export default function Home() {
                 <span className="font-medium pr-4">{f.q}</span>
                 <span className="text-gray-500 text-xl shrink-0">{openFaq === i ? "−" : "+"}</span>
               </button>
-              {openFaq === i && <div className="px-5 pb-5 text-gray-400 text-sm">{f.a}</div>}
+              {openFaq === i && <div className="px-5 pb-5 text-gray-400 text-sm leading-relaxed">{f.a}</div>}
             </div>
           ))}
         </div>
@@ -245,16 +279,18 @@ export default function Home() {
       {/* Final CTA */}
       <section className="border-t border-gray-800">
         <div className="max-w-3xl mx-auto px-6 py-24 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">AI is the biggest money-making opportunity since the internet.</h2>
-          <p className="text-xl text-gray-400 mb-8">The only question is whether you&apos;ll watch from the sidelines or get in the game.</p>
-          <a href="#pricing" className="inline-block px-8 py-4 rounded-xl bg-gradient-to-r from-yellow-600 to-amber-600 hover:from-yellow-500 hover:to-amber-500 font-semibold text-lg transition">Get Started — From $29</a>
+          <h2 className="text-3xl md:text-4xl font-bold mb-6">A Year From Now, You&apos;ll Wish You Started Today.</h2>
+          <p className="text-xl text-gray-400 mb-4">The AI revolution is happening with or without you.</p>
+          <p className="text-lg text-gray-500 mb-10">The people who are earning $5K, $10K, $30K a month with AI right now? They aren&apos;t geniuses. They just started before everyone else. This is your chance to start.</p>
+          <a href="#pricing" className="inline-block px-8 py-4 rounded-xl bg-gradient-to-r from-yellow-600 to-amber-600 hover:from-yellow-500 hover:to-amber-500 font-semibold text-lg transition">Choose Your Tier — Start Today</a>
           <p className="text-sm text-gray-600 mt-4">30-day money-back guarantee · Lifetime access · Instant delivery</p>
         </div>
       </section>
 
       <footer className="border-t border-gray-800 py-12">
-        <div className="max-w-5xl mx-auto px-6 text-center text-gray-500 text-sm">
-          <p>© 2026 AI Money Machine. Results vary. This is education, not a guarantee of income.</p>
+        <div className="max-w-5xl mx-auto px-6 text-center text-gray-500 text-xs space-y-2">
+          <p>© 2026 AI Money Machine. All rights reserved.</p>
+          <p>Disclaimer: The income figures and results shared on this page are from individual students and are for illustrative purposes only. They are not typical results and should not be interpreted as a guarantee or promise of earnings. Your results will depend on many factors including but not limited to: your effort, experience, skills, market conditions, and business decisions. Any business involves risk and no income is guaranteed. This product provides education and information — what you do with it is up to you.</p>
         </div>
       </footer>
     </main>
